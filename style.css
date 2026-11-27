@@ -1,0 +1,125 @@
+
+/* サイト全体の基本設定 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background-color: #f3f7f3;
+  color: #333333;
+}
+
+/* ヘッダー */
+header {
+  background-color: #3f7655;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+header p {
+  margin-bottom: 0;
+}
+
+/* メインの配置 */
+main {
+  width: 90%;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+/* 各コンテンツ */
+section {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* 見出し */
+section h2 {
+  color: #3f7655;
+  font-size: 22px;
+  margin-top: 0;
+}
+
+
+/* ヘッダーのデザイン改善 */
+header {
+  padding: 40px 20px;
+}
+
+header h1 {
+  letter-spacing: 2px;
+}
+
+header p {
+  font-size: 14px;
+}
+
+/* メインの配置 */
+main {
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+/* コンテンツのデザイン */
+section {
+  padding: 30px;
+  border: 1px solid #e5ece5;
+}
+
+/* 見出し */
+section h2 {
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e8f1e9;
+}
+
+/* 入力欄 */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 15px;
+  border: 1px solid #d5dfd5;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: white;
+}
+
+/* ボタン */
+button {
+  background-color: #3f7655;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* 食材一覧 */
+#foodList p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  margin: 10px 0;
+  background-color: #f3f7f3;
+  border-radius: 8px;
+}
+
+/* 削除ボタン */
+#foodList button {
+  background-color: #c46b62;
+}
